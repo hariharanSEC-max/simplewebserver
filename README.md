@@ -1,6 +1,6 @@
 # EX01 Developing a Simple Webserver
 ## Date:
-
+28.09.26
 ## AIM:
 To develop a simple webserver to serve html pages and display the Windows Specifications of your Laptop.
 
@@ -37,8 +37,56 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
 
+```
+<html>  
+    <head>
+        <title>Lap Spec</title>
+    </head>
+    <body>
+        <h2> HARIHARAN M</h2>
+        <h2> 26015112</h2>
+        <table border="1">
+            <caption>
+                Laptop Config
+            </caption>
+            <tr>
+                <th>S.NO</th>
+                <th>Category</th>
+                <th>Details</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Device Name</td>
+                <td>TL15-53M-G2</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Processor</td>
+                <td>Intel(R) Core(TM) 5 210H (2.20 GHz)</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Installed RAM</td>
+                <td>T6.0 GB (15.7 GB usable)</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Graphics Card</td>
+                <td>Intel(R) Graphics (128 MB)</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Stroage</td>
+                <td>104 GB of 477 GB used</td>
+            </tr>
+
+        </table>
+    </body>
+</html>
+```
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f7cb4308-5e8f-49fe-a6b0-05854be38b5f" />
 
 
 ## RESULT:
